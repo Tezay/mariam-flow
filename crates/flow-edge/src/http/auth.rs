@@ -21,7 +21,7 @@ pub(super) const SESSION_COOKIE: &str = "mf_session";
 ///
 /// The content security policy itself is not here: only the build knows the
 /// hash of the script SvelteKit inlines, so the policy travels in the
-/// document (see `dashboard/svelte.config.js`). What a document cannot
+/// document (see `dashboard/vite.config.ts`). What a document cannot
 /// carry is sent here instead.
 ///
 /// - `nosniff` stops a browser from second-guessing a declared content
